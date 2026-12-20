@@ -1,0 +1,13 @@
+*.mp3
+*.wav
+*.mp4
+*.m4a
+lyrics.py
+align.json
+web/data.js
+web/fonts/*.ttf
+raw/
+images/
+st_*.jpg
+cuts.jpg
+__pycache__/
